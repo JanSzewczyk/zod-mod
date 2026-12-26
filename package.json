@@ -30,7 +30,7 @@
     "dist/**"
   ],
   "scripts": {
-    "build": "tsup",
+    "build": "tsdown",
     "lint": "eslint .",
     "lint:ci": "eslint . -o eslint-results.sarif -f @microsoft/eslint-formatter-sarif",
     "lint:fix": "eslint . --fix",
@@ -58,7 +58,7 @@
     "lodash-es": "^4.17.21",
     "prettier": "^3.5.3",
     "semantic-release": "^24.2.3",
-    "tsup": "^8.3.6",
+    "tsdown": "0.23.12",
     "typescript": "^5.8.3",
     "vite-tsconfig-paths": "^5.1.4",
     "vitest": "^3.1.1",
